@@ -34,14 +34,18 @@
           <span class="brand__tagline">A calm Salla theme for gold, silver and jewelry stores</span>
         </span>
       </a>
-      <a class="lang-switch" href="../index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a>
+      <div class="site-header__actions">
+        <a class="header-link" href="#support">Support</a>
+        <a class="lang-switch" href="../index.html" hreflang="ar" lang="ar" dir="rtl">العربية</a>
+      </div>
     </div>
   </header>
 
   <div class="doc-shell" id="top">
     <aside class="toc-rail" aria-label="Table of contents">
-      <p class="toc-rail__title">Contents</p>
-      <nav aria-label="On this page">
+      <div class="toc-rail__scroll">
+        <p class="toc-rail__title">Contents</p>
+        <nav aria-label="On this page">
         <ul class="toc__list">
           <li><a class="toc__link toc__link--top" href="#getting-started">Getting started</a></li>
           <li>
@@ -82,9 +86,18 @@
           </li>
           <li><a class="toc__link toc__link--top" href="#image-sizes">Recommended image sizes</a></li>
           <li><a class="toc__link toc__link--top" href="#faq">FAQ</a></li>
-          <li><a class="toc__link toc__link--top" href="#support">Support</a></li>
-        </ul>
-      </nav>
+            <li><a class="toc__link toc__link--top" href="#support">Support</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="toc-support">
+        <p class="toc-support__title">Need help?</p>
+        <div class="toc-support__actions">
+          <a class="btn btn--primary btn--sm" href="https://wa.link/cpqvrb" target="_blank" rel="noopener noreferrer">WhatsApp support</a>
+          <a class="toc-support__link" href="#support">All support options</a>
+        </div>
+        <p class="toc-support__note">Reply within 1 business day.</p>
+      </div>
     </aside>
 
     <main id="main-content" class="doc-main">
@@ -145,6 +158,10 @@
           <li><strong>Home components:</strong> 18 blocks</li>
           <li><strong>Last updated:</strong> December 29, 2026</li>
         </ul>
+        <div class="intro-actions">
+          <a class="btn btn--primary" href="#getting-started">Start installing</a>
+          <a class="btn btn--secondary" href="#support">Contact support</a>
+        </div>
         <figure class="cover-figure">
           <img src="../assets/images/ibreez-cover.webp" width="1200" height="900" loading="lazy" alt="Ibreez storefront theme shown on desktop monitor, laptop and mobile phone">
         </figure>
@@ -158,28 +175,56 @@
           <li class="steps-list__item">
             <div>
               <h3>Install the theme from the Salla theme store</h3>
-              <p>Open the Salla Theme Store, search for Ibreez, and purchase or install it on your store so it appears in your themes list.</p>
+              <p>From your Salla dashboard, follow this path to install Ibreez:</p>
+              <div class="crumb-trail" aria-label="Installation path">
+                <span class="crumb-trail__step">Dashboard</span>
+                <span class="crumb-trail__sep" aria-hidden="true">›</span>
+                <span class="crumb-trail__step">Theme Store</span>
+                <span class="crumb-trail__sep" aria-hidden="true">›</span>
+                <span class="crumb-trail__step">Search: Ibreez</span>
+                <span class="crumb-trail__sep" aria-hidden="true">›</span>
+                <span class="crumb-trail__step">Install</span>
+              </div>
+              <p class="step-meta">Ibreez reads your store&rsquo;s primary color and font automatically from first install, then appears in your themes list.</p>
             </div>
           </li>
           <li class="steps-list__item">
             <div>
               <h3>Open the theme editor</h3>
-              <p>In your Salla dashboard, go to <span class="path-crumb">Sales channels → Theme management → Customize</span> next to Ibreez to launch the live editor.</p>
+              <p>Once installed, open the live editor next to Ibreez through:</p>
+              <div class="crumb-trail" aria-label="Theme editor path">
+                <span class="crumb-trail__step">Sales channels</span>
+                <span class="crumb-trail__sep" aria-hidden="true">›</span>
+                <span class="crumb-trail__step">Theme management</span>
+                <span class="crumb-trail__sep" aria-hidden="true">›</span>
+                <span class="crumb-trail__step">Customize</span>
+              </div>
             </div>
           </li>
           <li class="steps-list__item">
             <div>
               <h3>Add home components and adjust settings</h3>
-              <p>Add and reorder the home page blocks that fit your catalog, then review color mode, header, footer and product card settings under Theme settings.</p>
+              <p>Start with your core home blocks and review the essential settings before uploading imagery:</p>
+              <ul class="step-checklist">
+                <li><strong>Home components:</strong> Add and reorder blocks from the <a href="#home-components">18 available components</a>, such as <a href="#comp-enhanced-slider">Enhanced image slider</a>, <a href="#comp-marquee">Announcement strip</a>, <a href="#comp-main-links">Category tiles</a>, <a href="#comp-featured-products">Featured products</a>, and <a href="#comp-size-tool">Size tool</a>.</li>
+                <li><strong>Core theme settings:</strong> Review <a href="#group-look">Colors and overall look</a>, <a href="#group-header">Header</a> (including the alternative logo for dark mode), and <a href="#group-card">Product card</a> under <a href="#theme-settings">Theme settings</a>.</li>
+                <li><strong>Image sizes:</strong> Check the <a href="#image-sizes">recommended image sizes table</a> before uploading so banners and reels do not crop unexpectedly.</li>
+              </ul>
             </div>
           </li>
           <li class="steps-list__item">
             <div>
-              <h3>Save and publish</h3>
-              <p>Check both mobile and desktop previews to verify images and text, then save and publish your changes to make them live for shoppers.</p>
+              <h3>Preview, save and publish</h3>
+              <p>Before publishing live to shoppers, run through these three checks:</p>
+              <ul class="step-checklist">
+                <li>Preview your storefront on both <strong>mobile</strong> and <strong>desktop</strong> widths.</li>
+                <li>Confirm every added block has complete content — empty blocks hide automatically so no blank spaces show.</li>
+                <li>Click <strong>Save</strong> and then <strong>Publish</strong> to make your updates live.</li>
+              </ul>
             </div>
           </li>
         </ol>
+        <p class="tip steps-tip"><strong>Need help during setup?</strong> Check the <a href="#faq">FAQ</a> for quick answers, or jump straight to <a href="#support">Support</a>.</p>
       </section>
 
       <!-- 2. Theme settings -->
@@ -1709,6 +1754,7 @@
             </div>
           </details>
         </div>
+        <p class="faq-support-cta">Didn&rsquo;t find your answer? <a href="#support">Contact support</a>.</p>
       </section>
 
       <!-- 6. Support -->
@@ -1716,16 +1762,33 @@
         <h2 id="h-support">Support</h2>
         <p class="section-lead">For setup questions or technical assistance with Ibreez, reach us through either official channel below.</p>
         <div class="support-grid">
-          <div class="support-card">
-            <span class="support-card__label">Email</span>
-            <a class="support-card__value" href="mailto:prog.tec.fr00@gmail.com">prog.tec.fr00@gmail.com</a>
+          <div class="support-card support-card--primary">
+            <h3 class="support-card__title">WhatsApp</h3>
+            <p class="support-card__desc">Best for quick setup questions and sharing screenshots while customizing.</p>
+            <div class="support-card__actions">
+              <a class="btn btn--primary" href="https://wa.link/cpqvrb" target="_blank" rel="noopener noreferrer">Start WhatsApp chat</a>
+            </div>
           </div>
           <div class="support-card">
-            <span class="support-card__label">WhatsApp</span>
-            <a class="support-card__value" href="https://wa.link/cpqvrb" target="_blank" rel="noopener noreferrer">https://wa.link/cpqvrb</a>
+            <h3 class="support-card__title">Email</h3>
+            <p class="support-card__desc">Best for detailed notes or attaching multiple screenshots.</p>
+            <span class="support-card__value">prog.tec.fr00@gmail.com</span>
+            <div class="support-card__actions">
+              <a class="btn btn--secondary btn--sm" href="mailto:prog.tec.fr00@gmail.com?subject=Ibreez%20Theme%20Support">Send email</a>
+              <button type="button" class="btn btn--secondary btn--sm" data-copy="prog.tec.fr00@gmail.com" data-copied-label="Email copied" data-feedback-target="email-copy-feedback">Copy email</button>
+              <span class="copy-feedback" id="email-copy-feedback" role="status" aria-live="polite"></span>
+            </div>
           </div>
         </div>
         <p class="support-note">We reply within one business day.</p>
+        <div class="support-checklist">
+          <p class="support-checklist__title">To help us reply faster, include:</p>
+          <ul>
+            <li>Your store URL on Salla.</li>
+            <li>The name of the setting or component you need help with.</li>
+            <li>A mobile or desktop screenshot when available.</li>
+          </ul>
+        </div>
       </section>
     </main>
   </div>

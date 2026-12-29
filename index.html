@@ -34,14 +34,18 @@
           <span class="brand__tagline">ثيم هادئ لمتاجر الذهب والفضة والمجوهرات على سلة</span>
         </span>
       </a>
-      <a class="lang-switch" href="en/index.html" hreflang="en" lang="en" dir="ltr">English</a>
+      <div class="site-header__actions">
+        <a class="header-link" href="#support">الدعم الفني</a>
+        <a class="lang-switch" href="en/index.html" hreflang="en" lang="en" dir="ltr">English</a>
+      </div>
     </div>
   </header>
 
   <div class="doc-shell" id="top">
     <aside class="toc-rail" aria-label="فهرس الدليل">
-      <p class="toc-rail__title">محتويات الدليل</p>
-      <nav aria-label="التنقل داخل الصفحة">
+      <div class="toc-rail__scroll">
+        <p class="toc-rail__title">محتويات الدليل</p>
+        <nav aria-label="التنقل داخل الصفحة">
         <ul class="toc__list">
           <li><a class="toc__link toc__link--top" href="#getting-started">البدء السريع</a></li>
           <li>
@@ -82,9 +86,18 @@
           </li>
           <li><a class="toc__link toc__link--top" href="#image-sizes">المقاسات الموصى بها للصور</a></li>
           <li><a class="toc__link toc__link--top" href="#faq">الأسئلة الشائعة</a></li>
-          <li><a class="toc__link toc__link--top" href="#support">الدعم الفني</a></li>
-        </ul>
-      </nav>
+            <li><a class="toc__link toc__link--top" href="#support">الدعم الفني</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="toc-support">
+        <p class="toc-support__title">تحتاج مساعدة؟</p>
+        <div class="toc-support__actions">
+          <a class="btn btn--primary btn--sm" href="https://wa.link/cpqvrb" target="_blank" rel="noopener noreferrer">واتساب الدعم</a>
+          <a class="toc-support__link" href="#support">خيارات التواصل</a>
+        </div>
+        <p class="toc-support__note">نرد خلال يوم عمل واحد.</p>
+      </div>
     </aside>
 
     <main id="main-content" class="doc-main">
@@ -145,6 +158,10 @@
           <li><strong>مكونات الرئيسية:</strong> 18 مكوّنًا</li>
           <li><strong>آخر تحديث:</strong> 29 ديسمبر 2026</li>
         </ul>
+        <div class="intro-actions">
+          <a class="btn btn--primary" href="#getting-started">ابدأ بتثبيت الثيم</a>
+          <a class="btn btn--secondary" href="#support">تواصل مع الدعم الفني</a>
+        </div>
         <figure class="cover-figure">
           <img src="assets/images/ibreez-cover.webp" width="1200" height="900" loading="lazy" alt="عرض واجهة ثيم إبريز على شاشة الكمبيوتر واللابتوب والجوال">
         </figure>
@@ -158,28 +175,56 @@
           <li class="steps-list__item">
             <div>
               <h3>تثبيت الثيم من متجر ثيمات سلة</h3>
-              <p>افتح متجر ثيمات سلة، ابحث عن ثيم «إبريز»، ثم اشتره أو ثبّته على متجرك ليُضاف إلى قائمة الثيمات الخاصة بك.</p>
+              <p>من لوحة تحكم متجرك اتبع المسار التالي لتثبيت ثيم «إبريز»:</p>
+              <div class="crumb-trail" aria-label="مسار التثبيت">
+                <span class="crumb-trail__step">لوحة التحكم</span>
+                <span class="crumb-trail__sep" aria-hidden="true">‹</span>
+                <span class="crumb-trail__step">متجر الثيمات</span>
+                <span class="crumb-trail__sep" aria-hidden="true">‹</span>
+                <span class="crumb-trail__step">بحث: إبريز</span>
+                <span class="crumb-trail__sep" aria-hidden="true">‹</span>
+                <span class="crumb-trail__step">التثبيت</span>
+              </div>
+              <p class="step-meta">يقرأ الثيم لون متجرك الأساسي وخطه تلقائيًا من أول تثبيت، ثم يُضاف إلى قائمة الثيمات الخاصة بك.</p>
             </div>
           </li>
           <li class="steps-list__item">
             <div>
               <h3>فتح محرر الثيم</h3>
-              <p>من لوحة تحكم سلة، انتقل إلى <span class="path-crumb">قنوات البيع ← إدارة الثيمات ← تخصيص</span> بجانب ثيم إبريز لفتح المحرر المباشر.</p>
+              <p>بعد التثبيت، افتح المحرر المباشر بجانب ثيم إبريز عبر المسار:</p>
+              <div class="crumb-trail" aria-label="مسار فتح المحرر">
+                <span class="crumb-trail__step">قنوات البيع</span>
+                <span class="crumb-trail__sep" aria-hidden="true">‹</span>
+                <span class="crumb-trail__step">إدارة الثيمات</span>
+                <span class="crumb-trail__sep" aria-hidden="true">‹</span>
+                <span class="crumb-trail__step">تخصيص</span>
+              </div>
             </div>
           </li>
           <li class="steps-list__item">
             <div>
               <h3>إضافة مكونات الصفحة الرئيسية وضبط الإعدادات</h3>
-              <p>أضف المكونات التي تناسب متجرك من قسم الصفحة الرئيسية ورتّبها، ثم عدّل إعدادات الألوان ورأس الصفحة وبطاقة المنتج من تبويب إعدادات الثيم.</p>
+              <p>ابدأ بالمكونات الأساسية لمتجرك ثم راجع الإعدادات العامة قبل رفع الصور:</p>
+              <ul class="step-checklist">
+                <li><strong>مكونات الصفحة الرئيسية:</strong> أضف ورتّب ما يناسب متجرك من <a href="#home-components">قائمة المكونات الـ 18</a>، مثل <a href="#comp-enhanced-slider">صور متحركة (محسنة)</a>، <a href="#comp-marquee">شريط إعلانات متحرك</a>، <a href="#comp-main-links">مربعات التصنيفات</a>، <a href="#comp-featured-products">منتجات مميزة</a>، و<a href="#comp-size-tool">أداة قياس المقاس</a>.</li>
+                <li><strong>إعدادات الثيم الأساسية:</strong> راجع <a href="#group-look">الألوان والشكل العام</a>، و<a href="#group-header">رأس الصفحة</a> (خصوصًا الشعار البديل للوضع الداكن)، و<a href="#group-card">بطاقة المنتج</a> من قسم <a href="#theme-settings">إعدادات الثيم</a>.</li>
+                <li><strong>مقاسات الصور:</strong> راجع جدول <a href="#image-sizes">المقاسات الموصى بها للصور</a> قبل الرفع حتى تظهر البنرات والريلز دون قصّ.</li>
+              </ul>
             </div>
           </li>
           <li class="steps-list__item">
             <div>
-              <h3>الحفظ والنشر</h3>
-              <p>راجع المعاينة على الجوال وسطح المكتب للتأكد من ظهور الصور والنصوص بوضوح، ثم اضغط حفظ ونشر لتفعيل التعديلات لعملائك.</p>
+              <h3>المعاينة والحفظ والنشر</h3>
+              <p>قبل تفعيل التعديلات للعملاء، تأكد من النقاط الثلاث التالية:</p>
+              <ul class="step-checklist">
+                <li>معاينة الواجهة على شاشة <strong>الجوال</strong> و<strong>سطح المكتب</strong> معًا.</li>
+                <li>التحقق من تعبئة بيانات كل مكوّن أضفته، لأن المكونات الفارغة تختفي تلقائيًا حتى لا تظهر فراغات.</li>
+                <li>الضغط على <strong>حفظ</strong> ثم <strong>نشر</strong> لتصبح التعديلات ظاهرة لجميع الزوار.</li>
+              </ul>
             </div>
           </li>
         </ol>
+        <p class="tip steps-tip"><strong>تحتاج مساعدة أثناء التثبيت؟</strong> راجع <a href="#faq">الأسئلة الشائعة</a> لحل سريع، أو انتقل مباشرة إلى <a href="#support">الدعم الفني</a>.</p>
       </section>
 
       <!-- 2. إعدادات الثيم -->
@@ -1709,6 +1754,7 @@
             </div>
           </details>
         </div>
+        <p class="faq-support-cta">لم تجد إجابة سؤالك؟ <a href="#support">تواصل مع الدعم الفني</a>.</p>
       </section>
 
       <!-- 6. الدعم الفني -->
@@ -1716,16 +1762,33 @@
         <h2 id="h-support">الدعم الفني</h2>
         <p class="section-lead">إذا واجهتك أي ملاحظة أثناء إعداد ثيم إبريز أو احتجت مساعدة في ضبط أحد المكونات، تواصل معنا عبر إحدى القناتين الرسميتين فقط.</p>
         <div class="support-grid">
-          <div class="support-card">
-            <span class="support-card__label">البريد الإلكتروني</span>
-            <a class="support-card__value" href="mailto:prog.tec.fr00@gmail.com">prog.tec.fr00@gmail.com</a>
+          <div class="support-card support-card--primary">
+            <h3 class="support-card__title">واتساب</h3>
+            <p class="support-card__desc">للاستفسارات السريعة ومشاركة لقطات الشاشة مباشرة أثناء التخصيص.</p>
+            <div class="support-card__actions">
+              <a class="btn btn--primary" href="https://wa.link/cpqvrb" target="_blank" rel="noopener noreferrer">افتح محادثة واتساب</a>
+            </div>
           </div>
           <div class="support-card">
-            <span class="support-card__label">واتساب</span>
-            <a class="support-card__value" href="https://wa.link/cpqvrb" target="_blank" rel="noopener noreferrer">https://wa.link/cpqvrb</a>
+            <h3 class="support-card__title">البريد الإلكتروني</h3>
+            <p class="support-card__desc">للرسائل التفصيلية أو إرفاق عدة صور للملاحظات التقنية.</p>
+            <span class="support-card__value">prog.tec.fr00@gmail.com</span>
+            <div class="support-card__actions">
+              <a class="btn btn--secondary btn--sm" href="mailto:prog.tec.fr00@gmail.com?subject=%D8%AF%D8%B9%D9%85%20%D8%AB%D9%8A%D9%85%20%D8%A5%D8%A8%D8%B1%D9%8A%D8%B2">إرسال بريد</a>
+              <button type="button" class="btn btn--secondary btn--sm" data-copy="prog.tec.fr00@gmail.com" data-copied-label="تم نسخ البريد" data-feedback-target="email-copy-feedback">نسخ البريد</button>
+              <span class="copy-feedback" id="email-copy-feedback" role="status" aria-live="polite"></span>
+            </div>
           </div>
         </div>
         <p class="support-note">نرد خلال يوم عمل واحد.</p>
+        <div class="support-checklist">
+          <p class="support-checklist__title">لتسريع الرد، يُفضّل إرسال:</p>
+          <ul>
+            <li>رابط متجرك على سلة.</li>
+            <li>اسم الإعداد أو المكوّن الذي تواجه فيه الملاحظة.</li>
+            <li>لقطة شاشة من الجوال أو سطح المكتب عند الإمكان.</li>
+          </ul>
+        </div>
       </section>
     </main>
   </div>
